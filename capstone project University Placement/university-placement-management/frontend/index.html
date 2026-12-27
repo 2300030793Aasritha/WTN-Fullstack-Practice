@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University Placement Management System</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg portal-navbar sticky-top">
+    <div class="container py-1">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold text-dark" href="index.html">
+        <span class="brand-mark"><i class="bi bi-mortarboard-fill"></i></span>
+        <span>UniPlace <span class="text-primary">Portal</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto ms-lg-4">
+          <li class="nav-item"><a class="nav-link fw-medium" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="#drives">Live Drives</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="#recruiters">Top Recruiters</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="#architecture">Microservices</a></li>
+        </ul>
+        <div class="d-flex gap-2">
+          <a href="login.html" class="btn btn-outline-primary px-3"><i class="bi bi-box-arrow-in-right me-1"></i> Login</a>
+          <a href="register.html" class="btn btn-brand px-3"><i class="bi bi-person-plus me-1"></i> Register</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero-section">
+    <div class="container hero-content">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <div class="hero-badge mb-3">
+            <i class="bi bi-cpu"></i> Powered by 7 Spring Boot Microservices &amp; MySQL
+          </div>
+          <h1 class="display-4 fw-bold lh-sm mb-3">University Placement Management System</h1>
+          <p class="lead text-light opacity-75 mb-4">
+            A unified campus recruitment platform connecting students, placement officers, and corporate recruiters with automated eligibility checks, live test tracking, interview scheduling, and real-time analytics.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="register.html" class="btn btn-light btn-lg fw-semibold px-4 text-primary">
+              <i class="bi bi-rocket-takeoff me-2"></i>Get Started
+            </a>
+            <a href="login.html" class="btn btn-outline-light btn-lg px-4">
+              <i class="bi bi-grid me-2"></i>Access Dashboards
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="row g-3" id="liveStatsGrid">
+            <div class="col-6">
+              <div class="hero-stat-card">
+                <div class="text-info fs-4 mb-1"><i class="bi bi-people-fill"></i></div>
+                <div class="fs-2 fw-bold" id="statStudents">—</div>
+                <div class="small text-light opacity-75">Registered Students</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="hero-stat-card">
+                <div class="text-warning fs-4 mb-1"><i class="bi bi-building-check"></i></div>
+                <div class="fs-2 fw-bold" id="statCompanies">—</div>
+                <div class="small text-light opacity-75">Partner Companies</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="hero-stat-card">
+                <div class="text-success fs-4 mb-1"><i class="bi bi-briefcase-fill"></i></div>
+                <div class="fs-2 fw-bold" id="statDrives">—</div>
+                <div class="small text-light opacity-75">Placement Drives</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="hero-stat-card">
+                <div class="text-light fs-4 mb-1"><i class="bi bi-trophy-fill"></i></div>
+                <div class="fs-2 fw-bold" id="statRate">—</div>
+                <div class="small text-light opacity-75">Placement Rate</div>
+              </div>
+            </div>
+          </div>
+          <div class="small text-light opacity-50 mt-3 text-end" id="liveStatusNote">
+            <i class="bi bi-circle-fill text-warning me-1" style="font-size:0.55rem"></i>Connecting to live microservices...
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Role Portals -->
+  <section id="features" class="py-5">
+    <div class="container py-3">
+      <div class="text-center mb-5">
+        <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-2 mb-2">Role-Based Portals</span>
+        <h2 class="fw-bold">Tailored Workspaces for Every Stakeholder</h2>
+        <p class="text-muted mx-auto" style="max-width:620px">Secure JWT-authenticated dashboards designed for seamless end-to-end campus placement operations.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="app-card app-card-hover p-4 h-100">
+            <div class="kpi-icon bg-primary-subtle text-primary mb-3"><i class="bi bi-mortarboard"></i></div>
+            <h5 class="fw-bold">Student Portal</h5>
+            <p class="text-muted small">Manage academic profiles, CGPA, backlogs, and resumes. Check drive eligibility instantly, apply in one click, and track test scores, interviews, and offers.</p>
+            <a href="login.html" class="fw-semibold text-decoration-none small">Open Student Portal <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="app-card app-card-hover p-4 h-100">
+            <div class="kpi-icon bg-success-subtle text-success mb-3"><i class="bi bi-bar-chart-line"></i></div>
+            <h5 class="fw-bold">Placement Officer Portal</h5>
+            <p class="text-muted small">Oversee students, companies, and placement drives. Configure eligibility rules, manage assessments, send broadcasts, and monitor branch &amp; company analytics.</p>
+            <a href="login.html" class="fw-semibold text-decoration-none small">Open Officer Portal <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="app-card app-card-hover p-4 h-100">
+            <div class="kpi-icon bg-warning-subtle text-warning mb-3"><i class="bi bi-building-gear"></i></div>
+            <h5 class="fw-bold">Recruiter Portal</h5>
+            <p class="text-muted small">Publish placement opportunities, review eligible candidates, record aptitude and technical round scores, schedule interviews, and release final offers.</p>
+            <a href="login.html" class="fw-semibold text-decoration-none small">Open Recruiter Portal <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Drives -->
+  <section id="drives" class="py-5 bg-white border-top border-bottom">
+    <div class="container py-2">
+      <div class="d-flex flex-wrap justify-content-between align-items-end mb-4 gap-2">
+        <div>
+          <span class="badge bg-info-subtle text-info rounded-pill px-3 py-2 mb-2">Open Opportunities</span>
+          <h2 class="fw-bold mb-0">Featured Placement Drives</h2>
+        </div>
+        <a href="login.html" class="btn btn-outline-primary btn-sm">Sign in to Check Eligibility</a>
+      </div>
+      <div class="row g-4" id="featuredDrives">
+        <div class="col-12 text-center text-muted py-4">Loading active placement drives...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partner Companies -->
+  <section id="recruiters" class="py-5">
+    <div class="container py-2">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold">Top Recruiting Partners</h2>
+        <p class="text-muted">Leading enterprises hiring talent through UniPlace Portal</p>
+      </div>
+      <div class="row g-4 justify-content-center" id="partnerCompanies">
+        <div class="col-12 text-center text-muted py-3">Loading partner companies...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Microservices Overview -->
+  <section id="architecture" class="py-5 bg-white border-top">
+    <div class="container">
+      <div class="text-center mb-4">
+        <span class="badge bg-secondary-subtle text-dark rounded-pill px-3 py-2 mb-2">System Architecture</span>
+        <h2 class="fw-bold">7 Independent Spring Boot Microservices</h2>
+      </div>
+      <div class="row g-3 justify-content-center">
+        <div class="col-6 col-md-3"><div class="kpi-card text-center"><div class="fw-bold text-primary">AuthService</div><div class="small text-muted">Port 8081 &bull; JWT/BCrypt</div></div></div>
+        <div class="col-6 col-md-3"><div class="kpi-card text-center"><div class="fw-bold text-primary">StudentService</div><div class="small text-muted">Port 8082 &bull; Profiles/Academics</div></div></div>
+        <div class="col-6 col-md-3"><div class="kpi-card text-center"><div class="fw-bold text-primary">CompanyService</div><div class="small text-muted">Port 8083 &bull; Companies/HR</div></div></div>
+        <div class="col-6 col-md-3"><div class="kpi-card text-center"><div class="fw-bold text-primary">PlacementService</div><div class="small text-muted">Port 8084 &bull; Drives/Criteria</div></div></div>
+        <div class="col-6 col-md-3"><div class="kpi-card text-center"><div class="fw-bold text-success">EligibilityService</div><div class="small text-muted">Port 8085 &bull; Rule Engine</div></div></div>
+        <div class="col-6 col-md-3"><div class="kpi-card text-center"><div class="fw-bold text-success">ApplicationService</div><div class="small text-muted">Port 8086 &bull; Pipeline/Analytics</div></div></div>
+        <div class="col-6 col-md-3"><div class="kpi-card text-center"><div class="fw-bold text-success">NotificationService</div><div class="small text-muted">Port 8087 &bull; Alerts/Broadcast</div></div></div>
+        <div class="col-6 col-md-3"><div class="kpi-card text-center"><div class="fw-bold text-dark">MySQL Database</div><div class="small text-muted">Port 3306 &bull; 14 Tables</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-light py-4">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <div class="small opacity-75">&copy; 2026 University Placement Management System (Java 17 &bull; Spring Boot 3 &bull; MySQL)</div>
+      <div class="d-flex gap-3 small">
+        <a href="login.html" class="text-light text-decoration-none opacity-75">Login</a>
+        <a href="register.html" class="text-light text-decoration-none opacity-75">Register</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script>
+    (async function loadLandingData() {
+      let online = false;
+      try {
+        const analytics = await UPMS.apiRequest(`${API_CONFIG.APPLICATION}/analytics`);
+        online = true;
+        document.getElementById("statStudents").textContent = analytics.totalStudents ?? 0;
+        document.getElementById("statCompanies").textContent = analytics.totalCompanies ?? 0;
+        document.getElementById("statDrives").textContent = analytics.totalDrives ?? 0;
+        document.getElementById("statRate").textContent = `${analytics.overallPlacementPercentage ?? 0}%`;
+      } catch {
+        document.getElementById("statStudents").textContent = "—";
+        document.getElementById("statCompanies").textContent = "—";
+        document.getElementById("statDrives").textContent = "—";
+        document.getElementById("statRate").textContent = "—";
+      }
+
+      const note = document.getElementById("liveStatusNote");
+      if (online) {
+        note.innerHTML = `<i class="bi bi-circle-fill text-success me-1" style="font-size:0.55rem"></i>Live microservices connected`;
+      } else {
+        note.innerHTML = `<i class="bi bi-circle-fill text-warning me-1" style="font-size:0.55rem"></i>Start backend services (8081–8087) to display live stats`;
+      }
+
+      try {
+        const drives = await UPMS.apiRequest(`${API_CONFIG.PLACEMENT}?status=PUBLISHED`);
+        const container = document.getElementById("featuredDrives");
+        if (!drives.length) {
+          container.innerHTML = `<div class="col-12 empty-state"><i class="bi bi-briefcase"></i>No published drives right now.</div>`;
+        } else {
+          container.innerHTML = drives.slice(0, 6).map(item => {
+            const d = item.drive;
+            const c = item.criteria || {};
+            const skills = (d.requiredSkills || "").split(",").filter(Boolean).slice(0, 4)
+              .map(s => `<span class="skill-tag">${UPMS.escapeHtml(s.trim())}</span>`).join("");
+            return `
+              <div class="col-md-6 col-lg-4">
+                <div class="drive-card">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <span class="badge bg-primary-subtle text-primary">${UPMS.escapeHtml(d.companyName)}</span>
+                    <span class="fw-bold text-success">${UPMS.escapeHtml(d.packageLpa)} LPA</span>
+                  </div>
+                  <h5 class="fw-bold mb-1">${UPMS.escapeHtml(d.title)}</h5>
+                  <div class="text-muted small mb-2"><i class="bi bi-person-badge me-1"></i>${UPMS.escapeHtml(d.jobRole)} &bull; <i class="bi bi-geo-alt ms-1 me-1"></i>${UPMS.escapeHtml(d.location)}</div>
+                  <div class="small text-secondary mb-2">Min CGPA: <strong>${c.minCgpa ?? 0}</strong> &bull; Branches: <strong>${UPMS.escapeHtml(c.allowedBranches || "ALL")}</strong></div>
+                  <div class="mb-3">${skills}</div>
+                  <div class="mt-auto d-flex justify-content-between align-items-center pt-2 border-top">
+                    <small class="text-muted"><i class="bi bi-calendar-event me-1"></i>Drive: ${UPMS.formatDate(d.driveDate)}</small>
+                    <a href="login.html" class="btn btn-sm btn-outline-primary">Apply Now</a>
+                  </div>
+                </div>
+              </div>`;
+          }).join("");
+        }
+      } catch {
+        document.getElementById("featuredDrives").innerHTML =
+          `<div class="col-12 text-center text-muted py-4">PlacementService (port 8084) is offline. Start services to view live drives.</div>`;
+      }
+
+      try {
+        const companies = await UPMS.apiRequest(`${API_CONFIG.COMPANY}/companies`);
+        const container = document.getElementById("partnerCompanies");
+        container.innerHTML = companies.slice(0, 6).map(c => `
+          <div class="col-sm-6 col-lg-4">
+            <div class="app-card p-3 d-flex align-items-center gap-3 h-100">
+              <img src="${UPMS.escapeHtml(c.logoUrl || "")}" alt="${UPMS.escapeHtml(c.name)}" class="rounded-3" width="52" height="52" style="object-fit:cover">
+              <div>
+                <div class="fw-bold">${UPMS.escapeHtml(c.name)}</div>
+                <div class="small text-muted">${UPMS.escapeHtml(c.industry)}</div>
+                <div class="small text-secondary"><i class="bi bi-geo-alt me-1"></i>${UPMS.escapeHtml(c.headquarters || "India")}</div>
+              </div>
+            </div>
+          </div>`).join("");
+      } catch {
+        document.getElementById("partnerCompanies").innerHTML =
+          `<div class="col-12 text-center text-muted py-3">CompanyService (port 8083) is offline.</div>`;
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - University Placement Portal</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <div class="auth-wrapper">
+    <div class="auth-card row g-0">
+      <div class="col-lg-5 auth-side d-none d-lg-flex flex-column justify-content-between">
+        <div>
+          <a href="index.html" class="d-inline-flex align-items-center gap-2 text-white text-decoration-none fw-bold fs-5 mb-4">
+            <span class="brand-mark"><i class="bi bi-mortarboard-fill"></i></span>
+            UniPlace Portal
+          </a>
+          <h3 class="fw-bold mb-3">Your Gateway to Campus Placements</h3>
+          <p class="opacity-75 small">Sign in with your university or corporate credentials to access your role-specific dashboard.</p>
+          <ul class="list-unstyled mt-4 small opacity-90">
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-info me-2"></i>Automated CGPA &amp; backlog eligibility checks</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-info me-2"></i>Real-time aptitude, technical &amp; interview updates</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-info me-2"></i>JWT-secured role-based access control</li>
+            <li><i class="bi bi-check-circle-fill text-info me-2"></i>Interactive placement analytics &amp; reports</li>
+          </ul>
+        </div>
+        <div class="small opacity-50">Java 17 &bull; Spring Boot 3 Microservices &bull; MySQL</div>
+      </div>
+
+      <div class="col-lg-7 p-4 p-md-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <div>
+            <h4 class="fw-bold mb-1">Sign In</h4>
+            <p class="text-muted small mb-0">Enter your email and password to continue</p>
+          </div>
+          <a href="index.html" class="btn btn-sm btn-outline-secondary"><i class="bi bi-house"></i></a>
+        </div>
+
+        <div id="loginAlert" class="alert alert-danger d-none py-2 small"></div>
+
+        <form onsubmit="handleLogin(event)">
+          <div class="mb-3">
+            <label class="form-label small fw-semibold">Email Address</label>
+            <input type="email" id="loginEmail" class="form-control form-control-lg fs-6" placeholder="name@university.edu" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label small fw-semibold">Password</label>
+            <input type="password" id="loginPassword" class="form-control form-control-lg fs-6" placeholder="Enter your password" required>
+          </div>
+          <button type="submit" id="loginBtn" class="btn btn-brand w-100 py-2 fw-semibold">
+            <i class="bi bi-box-arrow-in-right me-1"></i> Sign In
+          </button>
+        </form>
+
+        <div class="mt-4 pt-3 border-top">
+          <div class="small text-muted fw-semibold mb-2">Quick-Fill Demo Accounts (password: <code>Password@123</code>)</div>
+          <div class="row g-2">
+            <div class="col-sm-4">
+              <div class="demo-chip" onclick="fillDemo('ananya.iyer@university.edu', 'Password@123')">
+                <div class="fw-bold text-primary"><i class="bi bi-mortarboard me-1"></i>Student</div>
+                <div class="text-muted text-truncate">ananya.iyer@...</div>
+              </div>
+            </div>
+            <div class="col-sm-4">
+              <div class="demo-chip" onclick="fillDemo('officer@university.edu', 'Password@123')">
+                <div class="fw-bold text-success"><i class="bi bi-shield-check me-1"></i>Officer</div>
+                <div class="text-muted text-truncate">officer@univ...</div>
+              </div>
+            </div>
+            <div class="col-sm-4">
+              <div class="demo-chip" onclick="fillDemo('recruiter.amazon@company.com', 'Password@123')">
+                <div class="fw-bold text-warning"><i class="bi bi-building me-1"></i>Recruiter</div>
+                <div class="text-muted text-truncate">recruiter.amazon...</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-4 small">
+          Don't have an account? <a href="register.html" class="fw-semibold text-decoration-none">Create an account</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

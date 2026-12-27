@@ -1,0 +1,97 @@
+{
+  "info": {
+    "name": "University Placement Management System",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "token", "value": "" },
+    { "key": "authUrl", "value": "http://localhost:8081" },
+    { "key": "studentUrl", "value": "http://localhost:8082" },
+    { "key": "companyUrl", "value": "http://localhost:8083" },
+    { "key": "placementUrl", "value": "http://localhost:8084" },
+    { "key": "eligibilityUrl", "value": "http://localhost:8085" },
+    { "key": "applicationUrl", "value": "http://localhost:8086" },
+    { "key": "notificationUrl", "value": "http://localhost:8087" }
+  ],
+  "item": [
+    {
+      "name": "1. Auth - Login Officer",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{authUrl}}/api/auth/login",
+        "body": { "mode": "raw", "raw": "{\n  \"email\": \"officer@university.edu\",\n  \"password\": \"Password@123\"\n}" }
+      }
+    },
+    {
+      "name": "2. Auth - Login Student",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{authUrl}}/api/auth/login",
+        "body": { "mode": "raw", "raw": "{\n  \"email\": \"ananya.iyer@university.edu\",\n  \"password\": \"Password@123\"\n}" }
+      }
+    },
+    {
+      "name": "3. Students - List All",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{studentUrl}}/api/students"
+      }
+    },
+    {
+      "name": "4. Companies - List All",
+      "request": {
+        "method": "GET",
+        "url": "{{companyUrl}}/api/companies"
+      }
+    },
+    {
+      "name": "5. Drives - List Published",
+      "request": {
+        "method": "GET",
+        "url": "{{placementUrl}}/api/drives?status=PUBLISHED"
+      }
+    },
+    {
+      "name": "6. Eligibility - Check Student vs Drive",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{eligibilityUrl}}/api/eligibility/check?studentId=4&driveId=1"
+      }
+    },
+    {
+      "name": "7. Applications - Apply to Drive",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Authorization", "value": "Bearer {{token}}" },
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": "{{applicationUrl}}/api/applications",
+        "body": { "mode": "raw", "raw": "{\n  \"studentId\": 4,\n  \"driveId\": 1,\n  \"coverNote\": \"Excited to apply!\"\n}" }
+      }
+    },
+    {
+      "name": "8. Applications - Placement Analytics",
+      "request": {
+        "method": "GET",
+        "url": "{{applicationUrl}}/api/applications/analytics"
+      }
+    },
+    {
+      "name": "9. Notifications - Broadcast",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Authorization", "value": "Bearer {{token}}" },
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": "{{notificationUrl}}/api/notifications/broadcast",
+        "body": { "mode": "raw", "raw": "{\n  \"targetRole\": \"STUDENT\",\n  \"type\": \"GENERAL\",\n  \"title\": \"Placement Orientation\",\n  \"message\": \"All final-year students please attend tomorrow at 10 AM.\"\n}" }
+      }
+    }
+  ]
+}

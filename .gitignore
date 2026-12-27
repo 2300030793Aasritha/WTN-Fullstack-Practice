@@ -10,3 +10,7 @@ target/
 
 .vscode/
 package-lock.json
+
+__MACOSX/
+._*
+.DS_Store
